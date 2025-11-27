@@ -1,0 +1,113 @@
+body /*corps avec contenu*/
+{
+   background-color:#306090; /*Fond de couleur de la page */
+   color:#ffffff; /*couleur du contenu hors zone*/
+   font-family:"Trebuchet MS",Verdana,Geneva,Arial,Helvetica,sans-serif; /*styles de police*/
+   font-size:small; /*taille de police*/
+   margin:2em 1%; /*marge entre la bordure de page et bordure de contenu*/
+   padding:0; /*espace entre le contenu dans la zone et la bordure*/
+}
+
+#page /*page HTML*/
+{
+   color:#000000; /*couleur du texte dans la zone*/
+   background-color:#e9ecef; /*Fond de couleur du corps de texte*/
+   border:3px solid #000000; /*envergure de bordure = couleur*/
+   min-height:55em; /*taille minimale de la zone de contenu*/
+   height:55em; /*taille statique de la zone de contenu*/
+}
+
+nav /*menu*/
+{
+   right:5%; /*alignement de la gauche a 5% de la bordure de page*/
+   position:absolute; /*ne jamais changer la valeur de la position*/
+   width:15%; /*espace pris en horizontal*/
+   overflow:hidden; /*cacher le texte qui depasse*/
+   font-family:'Alef';
+}
+
+nav h3 /*elements titres de niveau 3 dans le menu*/
+{
+   border-color:#f09000; /*couleur de bordure du menu*/
+   border-style:solid; /*bordure de style solide*/
+   border-width:0 0 3px 0; /*envergure de bordure*/
+   font-size:medium; /*taille de police du texte*/
+   font-weight:bold; /*police de texte gras*/
+   margin:0; /*marge*/
+   padding-left:0em; /*espace entre bordure et contenu du menu*/
+   text-transform:uppercase; /*majuscules pour les titres de niveau 3*/
+}
+
+nav ul /*liste dans le menu*/
+{
+   margin-bottom:1.5em; /*marge en dessous*/
+   margin-top:0.5em; /*marge au dessus*/
+}
+
+nav li /*element de liste dans le menu*/
+{
+   list-style:none; /*ne pas appeler un style de liste*/
+}
+
+nav a /*elements hyperlink*/
+{
+   display:block; /*affichage en bloc pour elements hyperlink*/
+}
+
+article /*l'article*/
+{
+   margin-left:30%; /*margede la gauche du texte principale sur le corps de texte*/
+   background-color:#ff8e5d85; /*couleur de fond de l'article*/
+   border:1px solid #ffe711; /*taille, style, couleur de bordure*/
+   line-height:150%; /*taille de chaque ligne*/
+   font-family:'Nautilus Pompilius';
+   margin:0 3% 2em 21%; /*marge de l'article*/
+   padding:0 2% 3em 2%; /*espace entre l'article et le corps de contenu*/
+   color:#170000; /*couleur du texte dans l'article*/
+}
+
+article h2 /*elements titre de niveau 2 dans l'article*/
+{
+   text-align:center; /*alignement des elements titre de niveau 2*/
+   text-transform:capitalize; /*majuscules pour chaque mot des elements titre de niveau 2*/
+   text-decoration:underline; /*element de titre niveau 2 soulignés*/
+   text-underline-position:under; /*position du soulignement*/
+   margin-bottom:2em; /*marge en dessous*/
+   margin-top:1em; /*marge au dessus*/
+   border-color:#f09000; /*couleur de bordure*/
+   border-style:double; /*style de bordure*/
+   border-width:0 0 3px 0; /*envergure de bordure*/
+   color:#a2b707 /*couleur des elements titres de niveau 2*/
+}
+
+header /*l'entete*/
+{
+   margin:2em 3% 1% 3%; /*marge de l'en-tete*/
+   padding: 0.05em 0 0.05em 0; /*espace entre l'entete et le reste du contenu*/
+   font-size:200%; /*ratio de taille de police*/
+   background-color:#ffd000; /*couleur de fond*/
+   border-radius:25px; /*definit les arroundissements des coins de l'entete*/
+}
+
+header h1 /*style de titre de l'entete*/
+{
+  text-align:center; /*aligner l'entete au centre de la zone de contenu*/
+  font-family: 'Jazz LET Plain';
+  src: url('"C:\Users\renan\Downloads\jazz-let\JazzLETPlain-1.0.ttf"') format('ttf'),
+  font-weight: normal;
+  font-style: normal;
+}
+
+header .logo /*code sur le logo dans l'entete*/
+{
+   float:left; /*appliquer vers la gauche superpose avec le reste de l'entete*/
+   margin-top:20px; /*marge du dessus*/
+   margin-bottom:5px; /*marge du dessous*/
+   margin-left:1%; /*marge de gauche*/
+   display:block; /*l'element affiche est un bloc*/
+}
+
+html>body #page /*fermer le code sur la page et la zone de contenu*/
+{
+   height:auto; /*adapter la taille du format HTML automatiquement pour afficher son contenu*/
+}
